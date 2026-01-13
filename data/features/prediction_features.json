@@ -1,0 +1,10 @@
+# 📄 File: National_Real_Asset_Exchange/data/features/prediction_features.json
+{
+  "loan_id": "",
+  "item_type": "",
+  "borrower_income": 0,
+  "loan_amount": 0,
+  "interest_rate": 0.0,
+  "term_length": 0
+}
+

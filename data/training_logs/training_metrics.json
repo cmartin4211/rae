@@ -1,0 +1,8 @@
+# 📄 File: National_Real_Asset_Exchange/data/training_logs/training_metrics.json
+{
+  "model_version": "v0.0.1",
+  "accuracy": null,
+  "loss": null,
+  "timestamp": "YYYY-MM-DDTHH:MM:SSZ"
+}
+

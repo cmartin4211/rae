@@ -1,0 +1,12 @@
+# 📄 File: National_Real_Asset_Exchange/data/models/model_metadata.json
+{
+  "model_version": "v0.0.1",
+  "trained_on": "YYYY-MM-DD",
+  "features_used": ["borrower_income", "loan_amount", "interest_rate", "term_length"],
+  "metrics": {
+    "accuracy": null,
+    "precision": null,
+    "recall": null
+  }
+}
+

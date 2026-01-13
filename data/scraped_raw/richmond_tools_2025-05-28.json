@@ -1,0 +1,11 @@
+# 📄 File: National_Real_Asset_Exchange/data/scraped_raw/richmond_tools_2025-05-28.json
+[
+  {
+    "title": "Example Listing",
+    "price": 100,
+    "location": "Richmond, VA",
+    "url": "http://example.com",
+    "date_posted": "2025-05-28"
+  }
+]
+

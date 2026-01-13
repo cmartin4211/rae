@@ -1,0 +1,4 @@
+# 📄 File: National_Real_Asset_Exchange/data/scraped_raw/raw_listings_dump.csv
+title,price,location,url,date_posted
+Example Listing,100,Richmond, VA,http://example.com,2025-05-28
+

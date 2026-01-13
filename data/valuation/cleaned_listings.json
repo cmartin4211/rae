@@ -1,0 +1,10 @@
+# 📄 File: National_Real_Asset_Exchange/data/valuation/cleaned_listings.json
+[
+  {
+    "title": "Example Listing",
+    "clean_price": 100.0,
+    "item_type": "Tool",
+    "condition": "Used"
+  }
+]
+

@@ -1,0 +1,9 @@
+# 📄 File: National_Real_Asset_Exchange/data/valuation/valued_items.json
+[
+  {
+    "item_id": "uuid-here",
+    "estimated_value": 120.0,
+    "confidence_score": 0.85
+  }
+]
+
